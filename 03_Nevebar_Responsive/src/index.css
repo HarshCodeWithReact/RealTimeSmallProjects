@@ -1,0 +1,27 @@
+body{
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+h1{
+ color: yellow;
+ margin-top: 4rem; 
+ margin-bottom: 1rem;
+}
+.img{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.img img{
+ border-radius: 8px;
+ border: 2px solid rgb(12, 171, 171);
+ width: 40%;
+ margin: 1rem;
+}
+@media(max-width:768px){
+  .img img {
+    width: 70%;
+ margin: 1rem;
+}
+}
